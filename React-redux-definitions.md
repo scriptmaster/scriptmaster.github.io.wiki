@@ -3,7 +3,7 @@
 ## Deps
 
 install redux redux thunk and react redux
-
+====
 > `npm install redux redux-thunk react-redux`
 
 
