@@ -10,15 +10,20 @@ install redux redux thunk and react redux
 ## Imports
 
 
-import create store and apply middleware from redux
+import redux store and apply middleware
 ----
 `import { createStore, applyMiddleware } from 'redux';`
 
-import thunk from redux thunk
+import redux thunk
 ----
+> import redux thunk
+
 `import { thunk } from 'redux-thunk';`
 
-import provider from react redux
+import react redux provider
 ----
 `import { Provider } from 'react-redux';
 
+import redux dev tools
+----
+`import { composeWithDevTools } from 'redux-devtools-extension';`
