@@ -2,10 +2,17 @@
 
 ## Deps
 
-install redux redux thunk and react redux
-====
+install redux thunk and react redux
+----
 > `npm install redux redux-thunk react-redux`
 
+install react redux with thunk
+----
+> `npm install redux redux-thunk react-redux`
+
+install react redux
+----
+> `npm install redux react-redux`
 
 ## Imports
 
