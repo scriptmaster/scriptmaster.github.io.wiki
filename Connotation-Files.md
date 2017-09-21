@@ -13,9 +13,21 @@ Connotation files are created with the extension `.d.md` with each definition ha
 
 ```md
 import react redux provider
----
+----
 `import { Provider } from 'react-redux';`
 ```
+
+The line before ---- are spoken by a person that are literally typed into the ide / editor, or run as a command.
+
+Commands are run with > prefix:
+
+
+```md
+install react redux with thunk
+----
+> yarn install redux redux-thunk react-redux
+```
+
 
 ### Author
 Mohammed Sheriff &copy; September 2017
