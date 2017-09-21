@@ -1,0 +1,21 @@
+# What are connotation files?
+
+These are definition or literation files with extension `.d.md` to map human verbal connotations to actual typings / ide snippets similar to emmet.
+
+
+## Why connotation files?
+
+These are useful in my verbal programming languages to be available in the future, by 2020 A.D.
+
+## How ?
+
+Connotation files are created with the extension `.d.md` with each definition having a definition and a code / command literation, seperated by four hyphens, for e.g.:
+
+```md
+import react redux provider
+---
+`import { Provider } from 'react-redux';
+```
+
+### Author
+Mohammed Sheriff &copy; September 2017
