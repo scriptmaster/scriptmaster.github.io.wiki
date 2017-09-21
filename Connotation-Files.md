@@ -9,7 +9,7 @@ These are useful in my verbal programming languages to be available in the futur
 
 ## How ?
 
-Connotation files are created with the extension `.d.md` with each definition having a definition and a code / command literation, seperated by four hyphens, for e.g.:
+Connotation files are created with the extension `.d.md` with each mapping having a line and a connotation (code / command literation) seperated by four hyphens, for e.g.:
 
 ```md
 import react redux provider
