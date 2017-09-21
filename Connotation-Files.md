@@ -14,7 +14,7 @@ Connotation files are created with the extension `.d.md` with each definition ha
 ```md
 import react redux provider
 ---
-`import { Provider } from 'react-redux';
+`import { Provider } from 'react-redux';`
 ```
 
 ### Author
