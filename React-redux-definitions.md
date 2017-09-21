@@ -1,6 +1,6 @@
 # Definitions for react-redux
 
-## Deps
+# Installs
 
 install redux thunk and react redux
 ----
@@ -14,7 +14,7 @@ install react redux
 ----
 > `npm install redux react-redux`
 
-## Imports
+# Imports
 
 
 import redux store and apply middleware
@@ -34,3 +34,10 @@ import react redux provider
 import redux dev tools
 ----
 `import { composeWithDevTools } from 'redux-devtools-extension';`
+
+
+# jsx
+
+jsx provider store
+----
+`<Provider store={store}></Provider>`
