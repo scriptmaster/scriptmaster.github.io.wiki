@@ -19,7 +19,7 @@ import react redux provider
 
 The line before ---- are spoken by a person that are literally typed into the ide / editor, or run as a command.
 
-Commands are run with > prefix:
+Commands are run if there is a > prefix:
 
 
 ```md
