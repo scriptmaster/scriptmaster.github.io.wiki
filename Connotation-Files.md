@@ -25,7 +25,7 @@ Commands are run if there is a > prefix:
 ```md
 install react redux with thunk
 ----
-> yarn install redux redux-thunk react-redux
+> yarn add redux redux-thunk react-redux
 ```
 
 
